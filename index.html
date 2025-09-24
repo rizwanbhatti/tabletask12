@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+<center>
+
+    <a href="#">Home</a>
+    <a href="pages/table1.html">Table 1</a>
+    <a href="pages/table2.html">Table 2</a>
+    
+</center>
+<br>
+<br>
+<br>
+
+<hr>
+
+
+    <table border="1" height="400">
+        <tr>
+            <th>Column 1</th>
+            <th>Column 2</th>
+        </tr>
+        <tr>
+            <td colspan="2"><center> Colspan Column </center> </td>
+        </tr>
+        <tr>
+            <td rowspan="2">Rowspan cell</td>
+            <td>cell2</td>
+        </tr>
+        <tr>
+            <td>
+                <table border="1" bgcolor="yellow" height="400">
+                    <tr>
+
+                        <th>Inner Column Heading 1</th>
+                        <th>Inner Column Heading 2</th>
+                    </tr>
+
+                    <tr>
+                        <th bgcolor="lightblue">
+                            Inner Data Cell 1
+                        </th>
+
+                        <th>
+
+                            <table border="1" bgcolor="lightgreen" height="300">
+                                <tr>
+                                    <th>Inner Most Column Heading 1</th>
+                                    <th>Inner Most Column Heading 2</th>
+                                </tr>
+
+                                <tr>
+
+                                    <td>innermost Data Cell 1</td>
+                                    <td>innermost Data Cell 2</td>
+                                </tr>
+
+                            </table>
+
+                        </th>
+
+                    </tr>
+
+
+                </table>
+
+
+            </td>
+        </tr>
+
+    </table>
+
+
+
+
+</body>
+
+</html>
